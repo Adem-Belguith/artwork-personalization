@@ -1,0 +1,21 @@
+film,viewer,image,image shows
+Pulp Fiction (1994),strongest romance fan,3,comedy
+Pulp Fiction (1994),strongest action fan,4,action
+Pulp Fiction (1994),strongest comedy fan,3,comedy
+Pulp Fiction (1994),strongest family fan,5,romance
+Pulp Fiction (1994),strongest scifi fan,2,dark
+"Matrix, The (1999)",strongest romance fan,1,dark
+"Matrix, The (1999)",strongest action fan,5,action
+"Matrix, The (1999)",strongest comedy fan,1,dark
+"Matrix, The (1999)",strongest family fan,0,romance
+"Matrix, The (1999)",strongest scifi fan,1,dark
+Forrest Gump (1994),strongest romance fan,2,romance
+Forrest Gump (1994),strongest action fan,3,action
+Forrest Gump (1994),strongest comedy fan,2,romance
+Forrest Gump (1994),strongest family fan,0,family
+Forrest Gump (1994),strongest scifi fan,1,family
+Titanic (1997),strongest romance fan,1,romance
+Titanic (1997),strongest action fan,5,action
+Titanic (1997),strongest comedy fan,1,romance
+Titanic (1997),strongest family fan,1,romance
+Titanic (1997),strongest scifi fan,5,action
